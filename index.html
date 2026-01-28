@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<style>
+body{
+
+  background-color: rgb(109, 185, 112);
+     display:flex;
+    justify-content:center;
+    align-items:center;
+  
+    border-radius: 20px;
+    /* height:100vh; */
+}
+
+textarea{
+
+  width: 200;
+  height: 70px;
+}
+
+div{
+    padding: 40px;
+    margin: 40px;
+ width: 700px;
+   border: solid red;
+background-color: rgba(93, 96, 223, 0.479);
+}
+
+h1{
+align-content: center;
+color: rgb(56, 10, 223);
+
+}
+</style>
+
+
+
+<form action="/action_page.php">
+<h1>STUDENTS REGISRATION FORM USING TABLE IN HTML</h1>
+<div >
+   <label for="fname">First name:</label>
+   &thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+  <input type="text" id="fname" name="fname" placeholder="First name">
+  (Max 50 Characters Allowed)<br><br><br>
+
+ <label for="lname">Last name:</label>
+ &thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+  <input type="text" id="lname" name="lname" placeholder="Last name">
+  (Max 50 Characters Allowed)<br><br><br>
+
+
+   <label for="email">Enter your email:</label>
+   &thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+  <input type="email" id="email" name="email" placeholder=" your email"><br><br><br>
+
+
+    <label for="phone">Enter a phone number:</label>
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+  <input type="tel" id="phone" name="phone" placeholder="123-45-678" maxlength="10" pattern="[0-9]{3}-[0-9]{2}-[0-9]{3}" required>
+   (10 Digits Allowed)<br><br><br>
+
+
+   <label for="gender">Gender:</label>
+   &thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+   <input type="radio" name="gender">Male
+   <input type="radio" name="gender">female<br><br><br>
+
+ 
+   <label for="birthday">Date Of Birth:</label>
+  
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+  <input type="date" id="birthday" name="birthday"><br><br><br>
+
+
+  <label for="Address">Address:</label>
+&thinsp;&thinsp;&thinsp; &thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+  <textarea >ADDRESS</textarea><textarea ></textarea><br><br><br>
+
+
+  <label for="City">City:</label>
+  &thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp; &thinsp;&thinsp;&thinsp; &thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+<input type="city" id="city" name="city" placeholder=" City">
+(Max 50 Characters Allowed)<br><br><br>
+
+ <label for="pin">Pin Code:</label>
+ &thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+  <input type="text"  id="pin" name="pin" placeholder=" Pin Code" maxlength="4" size="6" >
+(Max 4 Characters Allowed)<br><br><br>
+
+ 
+<label for="state">State</label>
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+<input type="state" placeholder=" state">
+(Max 50 Characters Allowed)<br><br><br>
+
+<label for="country">Country</label>
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+<input type="Country"  placeholder=" Country"><br><br><br>
+
+
+<label for="hobbies">Hobbies:</label>&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+<input type="checkbox" name="Drawing">Drawing
+<!-- &thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp; -->
+<input type="checkbox" name="Singing">Singing
+
+<!-- &thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp; -->
+<input type="checkbox"name="dancing">dancing
+<!-- &thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp; -->
+<input type="checkbox" name="Sketching">Sketching<br>
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+ <label>
+  <input type="checkbox" id="otherCheck"> Others
+</label>
+
+<input type="text" id="otherText" placeholder="Ex: Teaching" disabled>
+(Max 50 Characters Allowed)<br><br><br>
+
+
+<label for="Qualification">Qualification:</label>
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;
+
+<input type="checkbox" name="Phd">Phd<br>
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+<input type="checkbox" name="Post Graduation(Masters)">Post Graduation(Masters)<br>
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+<input type="checkbox"name="Graduation(bachelors)">Graduation(bachelors)<br>
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+<input type="checkbox" name="Higher School(12)">Higher School(12)<br>
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+<input type="checkbox" name="High School(10)">High School(10)<br><br><br>
+
+<label for="Courses">Courses <br> Applied For:</label>
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;<input type="radio" name="gender">BCA(Bachelor of Computer Applications)<br>
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+<input type="radio" name="gender">B.Com(Bachelor of Commerce)<br>
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+<input type="radio" name="gender">B.Sc(Bachelor of Science)<br>
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+<input type="radio" name="gender">BA(Bachelor of Arts)<br>
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+<input type="radio" name="gender">MCA(Master of Computer Applications)<br>
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+<input type="radio" name="gender">M.Com(Master of Commerce)<br>
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+<input type="radio" name="gender">M.Sc(Master of Science)<br>
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+<input type="radio" name="gender">MA(Master of Arts)<br><br>
+<br><br>
+
+
+ <!-- &thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+  &thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+  &thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+  &thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+  &thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+  &thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+  &thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+  &thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+  &thinsp;&thinsp;&thinsp;&thinsp; -->
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+&thinsp;&thinsp;&thinsp;&thinsp;&thinsp;
+
+<input type="submit" value="Submit form">&thinsp;&thinsp;&thinsp;
+  <input type="reset" value="Reset form">
+ 
+
+  <script>
+  const otherCheck = document.getElementById("otherCheck");
+  const otherText = document.getElementById("otherText");
+
+  otherCheck.addEventListener("change", function () {
+    if (this.checked) {
+      otherText.disabled = false;
+      otherText.focus();
+    } else {
+      otherText.disabled = true;
+      otherText.value = "";
+    }
+  });
+</script>
+
+9+
+</div>
+
+</body>
+</html>
